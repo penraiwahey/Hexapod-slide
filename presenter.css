@@ -13,3 +13,4 @@ footer{grid-area:foot;display:grid;grid-template-columns:1fr 1fr 2fr;gap:10px}
 button{min-height:48px;border:0;border-radius:10px;background:#3a302a;color:#fff;font:inherit;padding:0 16px;cursor:pointer}#next{background:#ff6a13;color:#14100d;font-weight:600}
 button:focus-visible{outline:3px solid #fff}
 @media(max-width:760px){body{grid-template:"head" auto "views" auto "main" 1fr "foot" auto/minmax(0,1fr)}.views{grid-template-columns:1.5fr 1fr;align-items:start}figure+figure{width:auto}#plan{font-size:15px}#reset{padding:0 10px;font-size:15px}#time{font-size:30px}}
+#who{font-size:20px;font-weight:600}

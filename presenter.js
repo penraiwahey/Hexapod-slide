@@ -2,17 +2,19 @@
 const $ = s => document.getElementById(s), deck = window.opener;
 const total = NOTES.filter(m => m.sec).length;
 let n = 0, t0 = null;
+const page = document.body.dataset.deck || 'index.html';
 const mmss = s => Math.floor(s / 60) + ':' + String(Math.floor(s % 60)).padStart(2, '0');
 function frame(el, i) {
   el.style.visibility = i < NOTES.length ? '' : 'hidden';
   if (i >= NOTES.length) return;
-  if (!el.src) el.src = 'index.html?embed#' + (i + 1);
-  else el.contentWindow.location.replace(new URL('index.html?embed#' + (i + 1), location.href));
+  if (!el.src) el.src = page + '?embed#' + (i + 1);
+  else el.contentWindow.location.replace(new URL(page + '?embed#' + (i + 1), location.href));
 }
 function show(i) {
   n = Math.max(0, Math.min(NOTES.length - 1, i));
   if (n > 0 && t0 === null) t0 = Date.now();
   const m = NOTES[n], after = NOTES[n + 1];
+  $('who').textContent = m.who ? 'ผู้พูด: ' + m.who + (after?.who && after.who !== m.who ? ' (สไลด์สุดท้าย ส่งต่อให้' + after.who + ')' : '') : '';
   $('cue').textContent = m.cue; $('say').textContent = m.say;
   $('n0').textContent = m.sec ? `${n + 1} จาก ${total} ${m.name}` : m.name;
   $('n1').textContent = after ? 'ถัดไป: ' + after.name : '';

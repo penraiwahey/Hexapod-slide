@@ -109,3 +109,25 @@ body.idle{cursor:none}
 @media(prefers-reduced-motion:reduce){.on *,.on *::before,.novt section.on{animation:none!important}::view-transition-group(*){animation-duration:.01s}::view-transition-old(root),::view-transition-new(root){animation-name:none!important}}
 @media print{@page{size:1920px 1080px;margin:0}html{font-size:100px}body{height:auto;overflow:visible}section{display:block;position:relative;width:1920px;height:1080px;break-after:page;print-color-adjust:exact;-webkit-print-color-adjust:exact}#ui,#note,#list{display:none!important}*{animation:none!important}}
 #bags{left:-15%;object-position:50% 40%;-webkit-mask-image:linear-gradient(90deg,#000 80%,transparent);mask-image:linear-gradient(90deg,#000 80%,transparent)}
+.team{display:block;font-size:.42rem;font-weight:400;margin-top:.3rem}
+#list i{margin-left:auto;font-style:normal;opacity:.75}
+.solve{display:grid;align-items:center;padding:0 1.3rem}
+.solve div{display:grid;grid-template-columns:6.3rem 1fr;gap:1.5rem;align-items:center;padding:.62rem 0}
+.solve div+div{border-top:.03rem solid #14100d33}
+.solve dt{font-size:.72rem;color:#6b5a4c}
+.solve dd{font-size:1rem;font-weight:600;position:relative;line-height:1.25;white-space:nowrap}
+.solve dd::before{content:"";position:absolute;left:-1.15rem;top:50%;width:.42rem;height:.42rem;margin-top:-.21rem;border:solid var(--or);border-width:.13rem .13rem 0 0;transform:rotate(45deg)}
+.sys{list-style:none;display:flex;width:17.6rem}
+.sys li{flex:1 1 0;font-size:1.05rem;font-weight:600;position:relative;padding-top:1.3rem;line-height:1.35}
+.sys small{display:block;font-size:.44rem;font-weight:400;color:#d8cabb}
+.sys li::before{content:"";position:absolute;top:0;left:50%;width:.8rem;height:.8rem;margin-left:-.4rem;border-radius:50%;background:var(--or)}
+.sys li+li::after{content:"";position:absolute;top:.36rem;right:calc(50% + .6rem);width:calc(100% - 1.2rem);height:.08rem;background:repeating-linear-gradient(90deg,var(--or) 0 .2rem,transparent .2rem .4rem);animation:flow .7s linear infinite}
+@keyframes flow{from{background-position:0 0}to{background-position:.4rem 0}}
+.gait{display:grid;grid-template-columns:9.6rem 1fr;gap:1.3rem;align-items:center;padding-left:1.1rem}
+.top{position:relative}.top img{width:100%;display:block}.top svg{position:absolute;inset:0;width:100%;overflow:visible}
+.gait h2{font-size:1.45rem;line-height:1.35}
+.top path{fill:#14100d2e;stroke:var(--ink);stroke-width:7;stroke-linejoin:round}.top circle{fill:var(--ink)}
+.tb{opacity:0}.on .ta{animation:step 2.4s infinite}.on .tb{animation:step 2.4s -1.2s infinite}
+@keyframes step{0%,44%{opacity:1}50%,94%{opacity:0}100%{opacity:1}}
+.on .sys li,.on .solve div{animation:up .7s .2s both cubic-bezier(.2,.8,.2,1)}
+.sys li:nth-child(2),.solve div:nth-child(2){animation-delay:.6s!important}.sys li:nth-child(3),.solve div:nth-child(3){animation-delay:1s!important}.sys li:nth-child(4){animation-delay:1.4s!important}

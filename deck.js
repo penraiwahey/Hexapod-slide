@@ -45,7 +45,7 @@ function swap(n) {
   if (c && !embed && !calm) count(c);
   $('#pos').textContent = n + 1;
   const m = NOTES[n];
-  $('#note').innerHTML = `<b>${m.cue}</b><br>${m.say}`;
+  $('#note').innerHTML = `<b>${m.who ? m.who + ': ' : ''}${m.cue}</b><br>${m.say}`;
 }
 function go(n, quick) {
   n = Math.max(0, Math.min(slides.length - 1, n));
@@ -69,7 +69,7 @@ const fromHash = () => go((parseInt(location.hash.slice(1)) || 1) - 1, true);
 // หน้าจอผู้พูด
 function tell(to = popup) { if (to && !to.closed) to.postMessage({deck: 'at', n: cur}, '*'); }
 function present() {
-  popup = window.open('presenter.html#' + (cur + 1), 'presenter', 'width=1100,height=720');
+  popup = window.open((document.body.dataset.presenter || 'presenter.html') + '#' + (cur + 1), 'presenter', 'width=1100,height=720');
   if (!popup) toggle('#note');
 }
 addEventListener('message', e => {
@@ -86,7 +86,7 @@ function full() { document.fullscreenElement ? document.exitFullscreen() : root.
 function list() {
   toggle('#list');
   if ($('#list').hidden) return;
-  $('#list').innerHTML = NOTES.map((m, i) => `<button data-i="${i}"${i === cur ? ' class="on"' : ''}><b>${i + 1}</b>${m.name}</button>`).join('');
+  $('#list').innerHTML = NOTES.map((m, i) => `<button data-i="${i}"${i === cur ? ' class="on"' : ''}><b>${i + 1}</b>${m.name}${m.who ? `<i>${m.who}</i>` : ''}</button>`).join('');
   $('#list .on').focus();
 }
 if (!embed) {
