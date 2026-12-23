@@ -1,0 +1,15 @@
+@font-face{font-family:Kanit;font-weight:400;src:url(fonts/kanit-latin-400-normal.woff2)}
+@font-face{font-family:Kanit;font-weight:600;src:url(fonts/kanit-latin-600-normal.woff2)}
+@font-face{font-family:Kanit;font-weight:400;src:url(fonts/kanit-thai-400-normal.woff2);unicode-range:U+E00-E7F}
+@font-face{font-family:Kanit;font-weight:600;src:url(fonts/kanit-thai-600-normal.woff2);unicode-range:U+E00-E7F}
+*{box-sizing:border-box;margin:0}
+body{background:#14100d;color:#fff;font:400 18px/1.6 Kanit,sans-serif;height:100vh;height:100dvh;display:grid;gap:14px;padding:16px;grid-template:"head head" auto "views main" 1fr "foot foot" auto/minmax(0,1fr) minmax(0,1.35fr)}
+header{grid-area:head;display:flex;align-items:center;gap:18px}#time{font-size:38px;font-weight:600;line-height:1;font-variant-numeric:tabular-nums}#plan{flex:1;color:#d3c6b8}
+.views{grid-area:views;display:grid;gap:14px;align-content:start}figure{overflow:hidden}
+iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:8px;display:block;pointer-events:none;background:#000}
+figure+figure{width:65%}figcaption{color:#d3c6b8;font-size:16px;margin-top:4px}
+main{grid-area:main;overflow:auto;padding:0 8px}h1{font-size:clamp(28px,3.4vw,46px);line-height:1.3;color:#ff6a13;font-weight:600;margin-bottom:14px}#say{font-size:clamp(20px,2vw,28px);line-height:1.65}
+footer{grid-area:foot;display:grid;grid-template-columns:1fr 1fr 2fr;gap:10px}
+button{min-height:48px;border:0;border-radius:10px;background:#3a302a;color:#fff;font:inherit;padding:0 16px;cursor:pointer}#next{background:#ff6a13;color:#14100d;font-weight:600}
+button:focus-visible{outline:3px solid #fff}
+@media(max-width:760px){body{grid-template:"head" auto "views" auto "main" 1fr "foot" auto/minmax(0,1fr)}.views{grid-template-columns:1.5fr 1fr;align-items:start}figure+figure{width:auto}#plan{font-size:15px}#reset{padding:0 10px;font-size:15px}#time{font-size:30px}}
