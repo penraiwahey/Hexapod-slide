@@ -4,7 +4,7 @@
 
 | ฉบับ | สไลด์ | บทพูด | หน้าจอผู้พูด |
 | --- | --- | --- | --- |
-| สามคน (แมค ยีน แอ็ค) 22 สไลด์ | `index.html` | `notes.js` | `presenter.html` |
+| สามคน (แมค ยีน แอ็ค) 23 สไลด์ | `index.html` | `notes.js` | `presenter.html` |
 | คนเดียว 18 สไลด์ | `solo.html` | `notes-solo.js` | `presenter-solo.html` |
 
 แต่ละฉบับมีสไลด์สำรอง 2 หน้าสำหรับตอบคำถาม

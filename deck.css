@@ -131,3 +131,5 @@ body.idle{cursor:none}
 @keyframes step{0%,44%{opacity:1}50%,94%{opacity:0}100%{opacity:1}}
 .on .sys li,.on .solve div{animation:up .7s .2s both cubic-bezier(.2,.8,.2,1)}
 .sys li:nth-child(2),.solve div:nth-child(2){animation-delay:.6s!important}.sys li:nth-child(3),.solve div:nth-child(3){animation-delay:1s!important}.sys li:nth-child(4){animation-delay:1.4s!important}
+.qr{display:grid;grid-template-columns:8.8rem 1fr;gap:1.1rem;align-items:center;padding-left:1.1rem}
+.qr img{width:100%;display:block;border-radius:.2rem}.qr h2{font-size:1.05rem;white-space:nowrap}.qr small{font-size:.44rem}
