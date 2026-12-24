@@ -109,8 +109,6 @@ body.idle{cursor:none}
 @media(prefers-reduced-motion:reduce){.on *,.on *::before,.novt section.on{animation:none!important}::view-transition-group(*){animation-duration:.01s}::view-transition-old(root),::view-transition-new(root){animation-name:none!important}}
 @media print{@page{size:1920px 1080px;margin:0}html{font-size:100px}body{height:auto;overflow:visible}section{display:block;position:relative;width:1920px;height:1080px;break-after:page;print-color-adjust:exact;-webkit-print-color-adjust:exact}#ui,#note,#list{display:none!important}*{animation:none!important}}
 #bags{left:-15%;object-position:50% 40%;-webkit-mask-image:linear-gradient(90deg,#000 80%,transparent);mask-image:linear-gradient(90deg,#000 80%,transparent)}
-.team{display:block;font-size:.42rem;font-weight:400;margin-top:.3rem}
-#list i{margin-left:auto;font-style:normal;opacity:.75}
 .solve{display:grid;align-items:center;padding:0 1.3rem}
 .solve div{display:grid;grid-template-columns:6.3rem 1fr;gap:1.5rem;align-items:center;padding:.62rem 0}
 .solve div+div{border-top:.03rem solid #14100d33}

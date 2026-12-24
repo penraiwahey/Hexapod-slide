@@ -45,7 +45,7 @@ function swap(n) {
   if (c && !embed && !calm) count(c);
   $('#pos').textContent = n + 1;
   const m = NOTES[n];
-  $('#note').innerHTML = `<b>${m.who ? m.who + ': ' : ''}${m.cue}</b><br>${m.say}`;
+  $('#note').innerHTML = `<b>${m.cue}</b><br>${m.say}`;
 }
 function go(n, quick) {
   n = Math.max(0, Math.min(slides.length - 1, n));
@@ -86,7 +86,7 @@ function full() { document.fullscreenElement ? document.exitFullscreen() : root.
 function list() {
   toggle('#list');
   if ($('#list').hidden) return;
-  $('#list').innerHTML = NOTES.map((m, i) => `<button data-i="${i}"${i === cur ? ' class="on"' : ''}><b>${i + 1}</b>${m.name}${m.who ? `<i>${m.who}</i>` : ''}</button>`).join('');
+  $('#list').innerHTML = NOTES.map((m, i) => `<button data-i="${i}"${i === cur ? ' class="on"' : ''}><b>${i + 1}</b>${m.name}</button>`).join('');
   $('#list .on').focus();
 }
 if (!embed) {
